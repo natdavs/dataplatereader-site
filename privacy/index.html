@@ -7,14 +7,14 @@
 <meta name="description" content="Data Plate Reader Privacy Policy.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<style>
-:root{--ink:#14202B;--muted:#586776;--line:#E1E6EB;--soft:#F5F7F9;--navy:#16222D;--gold:#8A6400;--goldbg:#FFF4D1;--link:#1B5FC1}
+<style>:root{--page:#EEF1F4;--card:#FAFBFC;--soft:#E4E9EE;--top:#F6F8FA;--line:#D9E0E6}
+:root{--ink:#1F2A35;--muted:#5B6874;--navy:#16222D;--gold:#8A6400;--goldbg:#FFF4D1;--link:#1B5FC1}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--page)}
 a{color:var(--link)}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid #E6EAEE;background:#fff}
+header.top{border-bottom:1px solid var(--line);background:var(--top)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}
 .brand svg{width:32px;height:32px}
@@ -26,28 +26,28 @@ nav a{margin-left:18px;text-decoration:none;font-size:.95rem}
 .stores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .store{display:inline-block;min-width:240px;padding:13px 20px;border-radius:12px;font-weight:600;text-decoration:none}
 .store.dark{background:var(--navy);color:#fff}
-.store.light{background:#fff;color:var(--ink);border:1px solid #C9D2DA}
+.store.light{background:var(--card);color:var(--ink);border:1px solid #C9D2DA}
 h2.sec{font-size:1.4rem;margin:48px 0 18px;font-weight:650}
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.feat .wide{grid-column:1/-1}
-@media(min-width:760px){.feat{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.feat .wide{grid-column:span 2}}
+@media(min-width:760px){.feat{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
 @media(max-width:520px){.card{padding:12px}.card b{font-size:.95rem}.card span{font-size:.85rem}.icn{width:32px;height:32px}.icn svg{width:18px;height:18px}}
+.whogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(max-width:520px){.plan{padding:14px}.plan h3{font-size:1.05rem}.plan ul{padding-left:16px;font-size:.88rem}}
-.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
 .icn{width:38px;height:38px;border-radius:10px;background:var(--goldbg);display:flex;align-items:center;justify-content:center}
 .icn svg{width:22px;height:22px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .card b{display:block;margin:10px 0 4px}
 .card span{color:var(--muted);font-size:.95rem}
-.plan{border:1px solid var(--line);border-radius:14px;padding:20px}
+.plan{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--card)}
 .plan.pro{border:2px solid var(--navy)}
 .plan h3{margin:0 0 8px;font-size:1.2rem}
 .plan ul{margin:0;padding-left:20px;color:#3D4B57}
 .plan li{margin:4px 0}
-.plusai{margin:14px 0 0;padding:14px 18px;border-radius:12px;background:var(--soft);color:#3D4B57}
+.plusai{margin:14px 0 0;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:#3D4B57}
 .note{color:var(--muted);font-size:.92rem;text-align:center;margin:12px 0 0}
 .who{text-align:center;color:var(--muted);max-width:640px;margin:44px auto 56px}
-footer{border-top:1px solid #E6EAEE;background:var(--soft);padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-height:1.9}
+footer{border-top:1px solid var(--line);background:var(--soft);padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center;line-height:1.9}
 footer a{text-decoration:none;margin:0 6px}
 .doc{max-width:760px;margin:0 auto;padding:36px 20px 60px}
 .doc h1{font-size:2rem;margin:0 0 6px}
@@ -57,10 +57,10 @@ footer a{text-decoration:none;margin:0 6px}
 .doc ul{padding-left:22px}
 .doc table{border-collapse:collapse;width:100%;font-size:.93rem;margin:12px 0}
 .doc th,.doc td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
-.faq details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;background:var(--card)}
 .faq summary{font-weight:600;cursor:pointer}
 .faq details p{margin:10px 0 0}
-.contact{background:var(--soft);border-radius:14px;padding:20px;margin:18px 0}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
 </style>
 </head>
 <body>
